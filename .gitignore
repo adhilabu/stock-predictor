@@ -1,0 +1,4 @@
+venv
+venv/*
+*.pyc
+historical_data_20251211_163332.csv
